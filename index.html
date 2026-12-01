@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="vienna">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Vienna &amp; Prague · 22–25 Jan 2027</title>
+    <meta
+      name="description"
+      content="Mobile-friendly day-by-day winter itinerary for Vienna and Prague (22–25 Jan 2027) with live CET activity tracking and one-tap Google Maps routes."
+    />
+    <meta name="theme-color" content="#af3d2c" id="meta-theme-color" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Trip" />
+
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="top-bar" id="top-bar">
+      <div class="top-bar-inner">
+        <div class="brand-row">
+          <h1 class="app-heading" id="app-title">
+            <span class="city-dot" aria-hidden="true"></span>
+            <span>Vienna &amp; Prague</span>
+          </h1>
+          <div class="header-actions">
+            <span class="cet-clock" id="cet-clock" aria-live="polite">CET</span>
+            <button type="button" class="now-pill" id="btn-jump-now" hidden>
+              Now ↺
+            </button>
+          </div>
+        </div>
+
+        <nav class="day-strip" id="day-strip" role="tablist" aria-label="Trip days"></nav>
+      </div>
+    </header>
+
+    <main class="stage" id="main-stage">
+      <div class="day-banner" id="day-banner">
+        <span class="day-banner-title" id="day-banner-title">Friday, 22 Jan · Vienna</span>
+        <span class="day-banner-budget" id="day-banner-budget">Day est. €101 – €152</span>
+      </div>
+
+      <article class="activity-card" id="activity-card" aria-live="polite">
+        <div class="card-meta-top">
+          <span class="status-badge" id="status-badge">Stop 1 of 33</span>
+          <span class="cost-pill" id="activity-cost">€45.00</span>
+        </div>
+
+        <div class="time-heading-group">
+          <div class="time-range" id="activity-time">13:15 – 14:40</div>
+          <h2 class="activity-title" id="activity-title">Vienna Airport (VIE) → Hotel</h2>
+          <div class="cost-subnote" id="activity-cost-note"></div>
+        </div>
+
+        <div class="live-progress" id="live-progress" hidden>
+          <div class="live-progress-fill" id="live-progress-fill" style="width: 0%"></div>
+        </div>
+
+        <div class="rank-banner" id="rank-banner" hidden></div>
+
+        <p class="activity-summary" id="activity-summary"></p>
+
+        <div class="choices-list" id="choices-list" hidden></div>
+
+        <p class="practical-note" id="practical-note" hidden></p>
+
+        <div class="routes-stack" id="routes-stack" hidden></div>
+
+        <div class="places-section" id="places-section" hidden>
+          <span class="section-label">Places &amp; Tickets</span>
+          <div class="places-wrap" id="places-wrap"></div>
+        </div>
+
+        <button type="button" class="up-next-btn" id="btn-up-next">
+          <div class="up-next-text">
+            <span class="up-next-kicker" id="up-next-kicker">Up Next</span>
+            <span class="up-next-title" id="up-next-title"></span>
+          </div>
+          <span aria-hidden="true">→</span>
+        </button>
+      </article>
+    </main>
+
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Activity navigation">
+      <div class="bottom-nav-inner">
+        <button type="button" class="nav-step-btn" id="btn-prev-stop" aria-label="Previous activity">
+          ← Prev
+        </button>
+
+        <button
+          type="button"
+          class="all-stops-trigger"
+          id="btn-all-stops"
+          aria-haspopup="dialog"
+          aria-expanded="false"
+        >
+          <span class="trigger-counter" id="trigger-counter">Stop 1 / 33</span>
+          <span class="trigger-sub">All Stops ▴</span>
+        </button>
+
+        <button type="button" class="nav-step-btn" id="btn-next-stop" aria-label="Next activity">
+          Next →
+        </button>
+      </div>
+    </nav>
+
+    <div class="sheet-backdrop" id="sheet-backdrop" hidden>
+      <section
+        class="timeline-sheet"
+        id="timeline-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="sheet-title"
+      >
+        <div class="sheet-header">
+          <h2 class="sheet-title" id="sheet-title">Full 4-Day Schedule</h2>
+          <button type="button" class="sheet-close-btn" id="btn-close-sheet">Close</button>
+        </div>
+        <div class="sheet-body" id="sheet-body"></div>
+      </section>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
