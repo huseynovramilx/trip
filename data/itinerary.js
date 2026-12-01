@@ -41,7 +41,7 @@ export const TRIP_DAYS = [
     fullTitle: "Monday, 25 Jan · Prague & Departures",
     subtitle: "Morning Panoramic Pool, Prague Castle, Czech Lunch & Tank Pilsner, Clock Tower & Airport",
     theme: "prague",
-    dayTotal: "€131 – €164.10"
+    dayTotal: "€128.05 – €161.15"
   }
 ];
 
@@ -59,9 +59,9 @@ export const ACTIVITIES = [
     cost: "€45.00",
     costNote: "€22.50 × 2 pax (covers all Fri–Sun Vienna transit)",
     summary:
-      "Clear passport control (no checked-bag wait) and ride into Vienna to Grand Hotel Palace Schönbrunn. Earlier Schengen arrival (10:55) can meet at VIE arrivals or at the hotel.",
+      "Clear passport control (no checked-bag wait) and ride into Vienna to Grand Hotel Palace Schönbrunn. Earlier Schengen arrival (10:55) is best heading straight to the hotel rather than waiting 2.5h landside—drop bags free at reception, grab lunch, and optionally do the 4-min SPAR run early.",
     note:
-      "Rail works alert (Sep 2026 – Oct 2027): Inner S7 trunk line is closed. Take the ÖBB Railjet direct from VIE to Wien Meidling (~25 min) or Wien Hbf (~15 min), then U4 to Schönbrunn (~50 min total). Buy 2 × 24h WienMobil digital passes (€20.20/p) + ÖBB airport outer-zone leg (€2.30/p) per person.",
+      "Rail works alert (Sep 2026 – Oct 2027): Inner S7 trunk line is closed. Take ÖBB Railjet from VIE to Wien Meidling (~25 min) + U6 (2 stops to Längenfeldgasse, cross-platform) + U4 Schönbrunn, or to Wien Hbf (~15 min) + U1 (Karlsplatz) + U4 (~50 min total). Buy passes on each person's own phone: 2 × 24h WienMobil passes (€20.20/p) + ÖBB airport leg (€2.30/p)—activate Pass #1 today and schedule Pass #2 for Sat ~13:45/17:45, NOT immediately! (−€7.80 saver: 1×24h Fri + 2 × €3.10 digital singles Sat eve/Sun am.)",
     routes: [
       {
         label: "Transit Route (VIE → Hotel)",
@@ -104,7 +104,7 @@ export const ACTIVITIES = [
     cost: "€14 – €22",
     costNote: "Beer, wine & snacks for Fri + Sat · €0 due at check-in",
     summary:
-      "Check in at Grand Hotel Palace Schönbrunn (Schlossallee 8), then walk 4 minutes to SPAR to grab Austrian wine (Grüner Veltliner / Zweigelt), local beer (Stiegl, Ottakringer, Gösser), and snacks for both Vienna nights to chill in the room fridge.",
+      "Check in at Grand Hotel Palace Schönbrunn (Schlossallee 8), then walk 4 minutes to SPAR to grab Austrian wine (Grüner Veltliner / Zweigelt), local beer (Stiegl, Ottakringer, Gösser), and snacks for both Vienna nights to chill in the room fridge (already done if the earlier arrival stocked up!).",
     note:
       "Stock up now: regular Vienna supermarkets close Fri ~19:30, Sat 18:00 sharp, and all day Sunday! Confirm Sunday breakfast end time (10:30 vs. 11:00) at reception; borrow wine glasses & a corkscrew free from the Lobby Bar if needed.",
     routes: [
@@ -137,20 +137,20 @@ export const ACTIVITIES = [
     dayIndex: 0,
     dateISO: "2027-01-22",
     start: "15:35",
-    end: "16:35",
-    displayTime: "15:35 – 16:35",
+    end: "16:40",
+    displayTime: "15:35 – 16:40",
     city: "Vienna",
     title: "Golden-Hour Walk at Schönbrunn Park",
     cost: "€0",
     costNote: "Free park admission",
     summary:
-      "Stroll the free baroque grounds of Schönbrunn Palace Park and walk up the hill to the Gloriette terrace for sunset (~16:40 CET) over the palace and Vienna skyline.",
-    note: "Park gates close at 17:30 in January (~25 min walking loop).",
+      "Stroll the free baroque grounds of Schönbrunn Palace Park and walk up to the free ground terrace in front of the Gloriette colonnade for sunset (~16:40 CET) over the palace and Vienna skyline, exiting down at Schönbrunn U4.",
+    note: "~3.4 km / 45–50 min round-trip loop; park gates close at 17:30 in January. Paid Gloriette roof terrace is closed Nov–Mar, and steep hill paths may close if icy. (If your Friday flight is delayed past sunset, skip today and walk the park Saturday morning!)",
     routes: [
       {
-        label: "Walking Route (Hotel → Palace → Gloriette)",
+        label: "Walking Loop (Hotel → Palace → Gloriette → U4)",
         mode: "walking",
-        url: "https://www.google.com/maps/dir/?api=1&origin=Grand+Hotel+Palace+Sch%C3%B6nbrunn%2C+Wien&waypoints=Sch%C3%B6nbrunn+Palace%2C+Sch%C3%B6nbrunner+Schlo%C3%9Fstra%C3%9Fe+47%2C+1130+Wien&destination=Gloriette+Sch%C3%B6nbrunn%2C+Gloriettestra%C3%9Fe%2C+1130+Wien&travelmode=walking"
+        url: "https://www.google.com/maps/dir/?api=1&origin=Grand+Hotel+Palace+Sch%C3%B6nbrunn%2C+Wien&waypoints=Sch%C3%B6nbrunn+Palace%2C+Sch%C3%B6nbrunner+Schlo%C3%9Fstra%C3%9Fe+47%2C+1130+Wien%7CGloriette+Sch%C3%B6nbrunn%2C+Gloriettestra%C3%9Fe%2C+1130+Wien&destination=Sch%C3%B6nbrunn+U%2C+1130+Wien&travelmode=walking"
       }
     ],
     places: [
@@ -319,7 +319,7 @@ export const ACTIVITIES = [
     cost: "€0",
     costNote: "Included · served 06:30–10:30",
     summary:
-      "Enjoy the included hot & cold buffet breakfast at Grand Hotel Palace Schönbrunn. If skipping Schönbrunn's paid interior next, you can sleep in and eat closer to 09:30!",
+      "Enjoy the included hot & cold buffet breakfast at Grand Hotel Palace Schönbrunn. If you already walked Schönbrunn Park on Friday and skip Option B next, sleep in and eat ~09:15–10:15!",
     note: "Official Saturday breakfast hours: 06:30–10:30.",
     routes: [],
     places: [
@@ -338,17 +338,17 @@ export const ACTIVITIES = [
     end: "10:45",
     displayTime: "08:50 – 10:45",
     city: "Vienna",
-    title: "Schönbrunn Palace — Free Gardens or Interior",
+    title: "Schönbrunn Palace — Sleep In, Free Gardens, or Interior",
     cost: "€0 – €84",
     costNote: "€0 free gardens · €60–€84 Rank #6 interior",
     rank: { num: 6, total: 6, label: "Paid Rank #6/6 · First to Skip" },
     summary:
-      "Walk 8 minutes from the hotel to Schönbrunn. Choose between strolling the free royal grounds or booking an interior audio-guide tour.",
+      "Sleep in until ~09:30 if you did the sunset walk Friday! Otherwise walk 8 minutes from the hotel to Schönbrunn for the free royal grounds or an interior audio-guide tour.",
     choices: [
       {
         badge: "Free · Recommended",
-        title: "Option A — Free Gardens Only (€0)",
-        detail: "Walk the grand palace courtyard, French baroque parterre & Gloriette terrace (open 06:30–17:30)—or sleep in if you already walked the park on Friday!"
+        title: "Option A — Sleep In / Free Gardens Backup (€0)",
+        detail: "Sleep in if walked Friday! Otherwise stroll the grand courtyard, French baroque parterre & Gloriette ground terrace (open 06:30–17:30, free entry)."
       },
       {
         badge: "Paid Rank #6/6 · First to Skip",
@@ -480,6 +480,11 @@ export const ACTIVITIES = [
         label: "Walk (Lower Belvedere → Schwarzenbergplatz)",
         mode: "walking",
         url: "https://www.google.com/maps/dir/?api=1&origin=Lower+Belvedere%2C+Rennweg+6%2C+1030+Wien&destination=McDonald%27s%2C+Schwarzenbergplatz+17%2C+1010+Wien&travelmode=walking"
+      },
+      {
+        label: "Full Walk (Upper Belvedere → Gardens → Lunch)",
+        mode: "walking",
+        url: "https://www.google.com/maps/dir/?api=1&origin=Austrian+Gallery+Belvedere%2C+Prinz-Eugen-Stra%C3%9Fe+27%2C+1030+Wien&waypoints=Lower+Belvedere%2C+Rennweg+6%2C+1030+Wien&destination=McDonald%27s%2C+Schwarzenbergplatz+17%2C+1010+Wien&travelmode=walking"
       }
     ],
     places: [
@@ -599,8 +604,8 @@ export const ACTIVITIES = [
     cost: "€20 – €28",
     costNote: "2 coffees & 2 classic pastries",
     summary:
-      "Share Wiener Melange + Apfelstrudel, Sachertorte, or Kaiserschmarrn at Café Sperl, Café Hawelka, or Demel, then stroll the historic Biedermeier lanes of Spittelberg.",
-    note: "Top up any extra supermarket drinks before 18:00 Saturday close if needed! (Café Central is temporarily closed.)",
+      "Share Wiener Melange + Apfelstrudel, Sachertorte, or Kaiserschmarrn at Café Sperl, Café Hawelka, or Demel (also check if Café Central has reopened from its 2026 renovation), then stroll the historic Biedermeier lanes of Spittelberg.",
+    note: "Carry EUR cash (peak Saturday café hour) & top up any extra supermarket drinks before 18:00 Saturday close if needed!",
     routes: [
       {
         label: "Walking Route (Museum → Café Sperl → Spittelberg)",
@@ -625,6 +630,11 @@ export const ACTIVITIES = [
         url: "https://www.google.com/maps/search/?api=1&query=Demel%2C+Kohlmarkt+14%2C+1010+Wien"
       },
       {
+        name: "Café Central (Check Reopening)",
+        kind: "map",
+        url: "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Central%2C+Herrengasse+14%2C+1010+Wien"
+      },
+      {
         name: "Spittelberg Lanes",
         kind: "map",
         url: "https://www.google.com/maps/search/?api=1&query=Spittelberggasse%2C+1070+Wien"
@@ -644,7 +654,7 @@ export const ACTIVITIES = [
     costNote: "Included hotel perk (open 16:00–22:00)",
     summary:
       "Ride U4 or Tram 52/60 (~15–20 min) back to Grand Hotel Palace Schönbrunn for an unhurried sauna & steam session.",
-    note: "Covered by your 24h WienMobil pass.",
+    note: "Covered by your 2nd 24h WienMobil pass—ensure Pass #2 is active before boarding!",
     routes: [
       {
         label: "Transit Route (Spittelberg → Hotel)",
@@ -1102,7 +1112,7 @@ export const ACTIVITIES = [
     costNote: "900 CZK (450 CZK × 2) · or €0 courtyards only",
     rank: { num: 1, total: 6, label: "Paid Rank #1/6 · Top Priority" },
     summary:
-      "Ride Metro C (1 stop to I. P. Pavlova) + scenic Tram 22 uphill straight to Pražský hrad (no uphill hike!). Best single paid ticket of the trip.",
+      "Ride Metro C (2 stops to Muzeum) → Metro A (3 stops to Malostranská) → Tram 22 (2 stops uphill straight to Pražský hrad, ~23 min, no uphill hike!). Best single paid ticket of the trip.",
     choices: [
       {
         badge: "Paid Rank #1/6 · Top Priority",
@@ -1115,10 +1125,10 @@ export const ACTIVITIES = [
         detail: "Walk all 3 Castle courtyards, exterior of St. Vitus, 12:00 Changing of the Guard & panoramic terraces."
       }
     ],
-    note: "All interiors open Monday 09:00–16:00 in winter; buy tickets on-site or online. Prague Pass bonus: 50% off permanent Castle exhibitions + 20% off Lobkowicz Palace.",
+    note: "All interiors open Monday 09:00–16:00 in winter; buy tickets on-site or online. Prague Pass bonus: 50% off standalone permanent Castle exhibitions (separate from Main Circuit) + 20% off Lobkowicz Palace.",
     routes: [
       {
-        label: "Transit to Castle (Metro C + Tram 22)",
+        label: "Transit to Castle (Metro C + A + Tram 22)",
         mode: "transit",
         url: "https://www.google.com/maps/dir/?api=1&origin=Grand+Hotel+Prague+Towers%2C+Kongresov%C3%A1+1%2C+Praha+4&destination=Pra%C5%BEsk%C3%BD+hrad%2C+119+08+Praha+1&travelmode=transit"
       }
@@ -1146,15 +1156,15 @@ export const ACTIVITIES = [
     dayIndex: 3,
     dateISO: "2027-01-25",
     start: "12:45",
-    end: "14:15",
-    displayTime: "12:45 – 14:15",
+    end: "14:35",
+    displayTime: "12:45 – 14:35",
     city: "Prague",
     title: "Malá Strana Walk, Must-Try Czech Lunch & Charles Bridge",
     cost: "€35 – €48",
     costNote: "850–1,180 CZK w/ copper-tank beers",
     summary:
-      "Walk downhill via Nerudova Street → John Lennon Wall → Kampa Island. Sit down for Svíčková (beef sirloin in cream sauce w/ dumplings), goulash, fried cheese (smažák), or crispy pork knuckle + unpasteurized copper-tank Pilsner Urquell (hladinka pour), then cross Charles Bridge in daylight!",
-    note: "Lokál U Bílé kuželky opens 11:00 and Pork's Mostecká opens 12:00 on Mondays; Bistro Judita offers 20% off with the Prague Pass.",
+      "Walk downhill via Nerudova Street → John Lennon Wall → Kampa Island. Sit down (~13:15) for Svíčková (beef sirloin in cream sauce w/ dumplings), goulash, fried cheese (smažák), or crispy pork knuckle + unpasteurized copper-tank Pilsner Urquell (hladinka pour), then cross Charles Bridge in daylight!",
+    note: "~40 min downhill walking total + ~1h sit-down lunch. Lokál U Bílé kuželky opens 11:00 and Pork's Mostecká opens 12:00 on Mondays; Bistro Judita offers 20% off with the Prague Pass.",
     routes: [
       {
         label: "7-Stop Castle → Malá Strana → Clock Tower Walk",
@@ -1209,9 +1219,9 @@ export const ACTIVITIES = [
     id: "d4-clock-tower",
     dayIndex: 3,
     dateISO: "2027-01-25",
-    start: "14:15",
-    end: "15:15",
-    displayTime: "14:15 – 15:15",
+    start: "14:35",
+    end: "15:25",
+    displayTime: "14:35 – 15:25",
     city: "Prague",
     title: "Old Town Hall & Astronomical Clock Tower",
     cost: "€28.60 – €36.70",
@@ -1222,12 +1232,12 @@ export const ACTIVITIES = [
     choices: [
       {
         badge: "Paid Rank #3/6 · Optional",
-        title: "Climb / Lift to Tower Deck (350 CZK/p; 280 CZK if ≤26)",
-        detail: "Open Mon 10:00–19:00 (+100 CZK optional glass lift); buy tickets on the spot if you feel like going up."
+        title: "Climb / Lift to Tower Deck (350 CZK/p at desk; 280 CZK if ≤26)",
+        detail: "Open Mon 10:00–19:00 (+100 CZK optional glass lift); buy at the ground-floor desk to save 100 CZK vs. online (450 CZK)."
       },
       {
         badge: "Free €0 Option",
-        title: "Watch Hourly Apostles Show from Square (€0)",
+        title: "Watch 15:00 Apostles Show from Square (€0)",
         detail: "Stay on Old Town Square for the 15:00 chime if tired—you already got panoramic views from Vyšehrad, the Castle & your 26th-floor pool."
       }
     ],
@@ -1256,15 +1266,15 @@ export const ACTIVITIES = [
     id: "d4-coffee",
     dayIndex: 3,
     dateISO: "2027-01-25",
-    start: "15:15",
-    end: "15:45",
-    displayTime: "15:15 – 15:45",
+    start: "15:25",
+    end: "16:05",
+    displayTime: "15:25 – 16:05",
     city: "Prague",
     title: "Final Prague Coffee & Cake",
     cost: "€14 – €20",
     costNote: "350–500 CZK",
     summary:
-      "Warm up before heading back for your bags at historic 1902 Café Louvre (20% off Afternoon Tea for 2 w/ Prague Pass) or specialty EMA Espresso Bar.",
+      "Sit down at historic 1902 Café Louvre (20% off Afternoon Tea for 2 w/ Prague Pass—best if you skipped climbing the tower) or grab a quick specialty coffee & pastry at EMA Espresso Bar / along the walk toward Muzeum.",
     note: "~10 min walk from Old Town Square toward Muzeum / Národní třída.",
     routes: [
       {
@@ -1290,16 +1300,16 @@ export const ACTIVITIES = [
     id: "d4-bags",
     dayIndex: 3,
     dateISO: "2027-01-25",
-    start: "15:45",
-    end: "16:15",
-    displayTime: "15:45 – 16:15",
+    start: "16:05",
+    end: "16:30",
+    displayTime: "16:05 – 16:30",
     city: "Prague",
     title: "Collect Luggage at Hotel",
-    cost: "€2.95",
-    costNote: "72 CZK (2 × 30-min PID tickets)",
+    cost: "€3.75",
+    costNote: "92 CZK (2 × 90-min PID tickets · covers PRG too)",
     summary:
       "Ride Metro C (Muzeum → Vyšehrad, 2 stops / 4 min), pick up stored bags from reception, and confirm release of the €50 card deposit.",
-    note: "Activate a 30-min PID Lítačka app ticket (36 CZK/p) since your 24h pass expires around 15:00.",
+    note: "Activate ONE 90-min PID Lítačka app ticket (46 CZK/p) at 16:05—unlimited stopovers mean this single ticket covers both hotel bag pickup and the airport ride (valid until 17:35)!",
     routes: [
       {
         label: "Transit Route (Café Louvre → Hotel)",
@@ -1319,16 +1329,16 @@ export const ACTIVITIES = [
     id: "d4-airport-transit",
     dayIndex: 3,
     dateISO: "2027-01-25",
-    start: "16:20",
-    end: "17:15",
-    displayTime: "16:20 – 17:15",
+    start: "16:30",
+    end: "17:25",
+    displayTime: "16:30 – 17:25",
     city: "Prague",
     title: "Transit to Prague Airport (PRG)",
-    cost: "€3.75",
-    costNote: "92 CZK (2 × 90-min PID tickets)",
+    cost: "€0",
+    costNote: "Covered by 16:05 90-min PID ticket",
     summary:
       "Ride Metro C (Vyšehrad → Muzeum) → Metro A (Nádraží Veleslavín) → Trolleybus 59 directly to Terminals 1 & 2 (~45–50 min, beats Monday rush-hour traffic).",
-    note: "Activate a 90-min PID Lítačka app ticket (46 CZK/p) at 16:20.",
+    note: "Ride on the same 90-min PID Lítačka app ticket activated at 16:05 (no second ticket needed).",
     routes: [
       {
         label: "Airport Transit Route (Hotel → PRG)",
@@ -1348,9 +1358,9 @@ export const ACTIVITIES = [
     id: "d4-departures",
     dayIndex: 3,
     dateISO: "2027-01-25",
-    start: "17:15",
+    start: "17:25",
     end: "20:10",
-    displayTime: "17:15 – 20:10",
+    displayTime: "17:25 – 20:10",
     city: "Prague",
     title: "Airport Farewell & Evening Departures",
     cost: "€10 – €16",
@@ -1361,7 +1371,7 @@ export const ACTIVITIES = [
       {
         badge: "Schengen · 19:20 Departure",
         title: "Terminal 2",
-        detail: "Head through security by ~18:00."
+        detail: "Head through security by ~18:05."
       },
       {
         badge: "Non-Schengen · 20:10 Departure",
