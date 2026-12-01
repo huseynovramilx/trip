@@ -1,28 +1,23 @@
 :root {
-  --bg: hsl(36, 30%, 95.5%);
-  --bg-elevated: hsl(36, 40%, 99%);
-  --bg-subtle: hsl(35, 24%, 92.5%);
+  --bg: hsl(210, 18%, 96.6%);
+  --bg-elevated: hsl(210, 25%, 99.4%);
+  --bg-subtle: hsl(212, 16%, 92.4%);
   --ink: hsl(216, 25%, 13%);
   --ink-secondary: hsl(215, 14%, 38%);
   --ink-muted: hsl(215, 11%, 52%);
-  --hairline: hsl(34, 18%, 86%);
-  --hairline-strong: hsl(34, 16%, 78%);
+  --hairline: hsl(214, 15%, 86%);
+  --hairline-strong: hsl(214, 15%, 78%);
 
-  /* Default accent: Vienna Imperial Terracotta */
-  --accent: hsl(9, 60%, 43%);
-  --accent-hover: hsl(9, 62%, 37%);
-  --accent-ink: hsl(36, 45%, 99%);
-  --accent-soft: hsl(9, 62%, 94%);
-  --accent-soft-ink: hsl(9, 62%, 31%);
+  /* Default accent: Vienna Imperial Danube Blue */
+  --accent: hsl(218, 56%, 34%);
+  --accent-hover: hsl(218, 60%, 28%);
+  --accent-ink: hsl(210, 40%, 99%);
+  --accent-soft: hsl(216, 52%, 93%);
+  --accent-soft-ink: hsl(218, 60%, 26%);
 
   --live-bg: hsl(152, 48%, 92%);
   --live-ink: hsl(154, 62%, 23%);
   --live-dot: hsl(152, 62%, 34%);
-
-  --rank-top-bg: hsl(40, 78%, 91%);
-  --rank-top-ink: hsl(32, 74%, 26%);
-  --rank-skip-bg: hsl(35, 20%, 91%);
-  --rank-skip-ink: hsl(215, 14%, 36%);
 
   --shadow-card:
     0 1px 2px hsla(216, 25%, 12%, 0.04),
@@ -52,26 +47,21 @@
     --bg: hsl(215, 19%, 9.5%);
     --bg-elevated: hsl(215, 17%, 13.5%);
     --bg-subtle: hsl(215, 16%, 17.5%);
-    --ink: hsl(36, 24%, 94%);
+    --ink: hsl(210, 22%, 94%);
     --ink-secondary: hsl(215, 12%, 72%);
     --ink-muted: hsl(215, 10%, 56%);
     --hairline: hsl(215, 14%, 21%);
     --hairline-strong: hsl(215, 14%, 28%);
 
-    --accent: hsl(11, 65%, 56%);
-    --accent-hover: hsl(11, 68%, 62%);
-    --accent-ink: hsl(215, 22%, 10%);
-    --accent-soft: hsla(11, 60%, 52%, 0.16);
-    --accent-soft-ink: hsl(13, 78%, 78%);
+    --accent: hsl(213, 74%, 64%);
+    --accent-hover: hsl(213, 78%, 70%);
+    --accent-ink: hsl(215, 24%, 9%);
+    --accent-soft: hsla(213, 70%, 58%, 0.17);
+    --accent-soft-ink: hsl(210, 84%, 82%);
 
     --live-bg: hsla(152, 52%, 42%, 0.17);
     --live-ink: hsl(152, 62%, 72%);
     --live-dot: hsl(152, 62%, 52%);
-
-    --rank-top-bg: hsla(40, 74%, 52%, 0.17);
-    --rank-top-ink: hsl(42, 82%, 76%);
-    --rank-skip-bg: hsl(215, 15%, 19%);
-    --rank-skip-ink: hsl(215, 12%, 72%);
 
     --shadow-card:
       0 1px 2px hsla(0, 0%, 0%, 0.28),
@@ -280,13 +270,6 @@ a {
   color: var(--ink-secondary);
 }
 
-.day-banner-budget {
-  font-size: 0.75rem;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  color: var(--ink-muted);
-}
-
 .activity-card {
   background: var(--bg-elevated);
   border: 1px solid var(--hairline);
@@ -363,16 +346,6 @@ a {
   background: var(--live-dot);
 }
 
-.cost-pill {
-  font-size: 0.78rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  color: var(--ink);
-  background: var(--bg-subtle);
-  padding: 4px 10px;
-  border-radius: var(--radius-pill);
-}
-
 .time-heading-group {
   display: flex;
   flex-direction: column;
@@ -397,11 +370,6 @@ a {
   color: var(--ink);
 }
 
-.cost-subnote {
-  font-size: 0.76rem;
-  color: var(--ink-muted);
-}
-
 /* Live Progress Bar */
 .live-progress {
   height: 5px;
@@ -422,25 +390,6 @@ a {
   transition: width 300ms ease;
 }
 
-/* Paid Rank Tag */
-.rank-banner {
-  display: inline-flex;
-  align-items: center;
-  align-self: flex-start;
-  gap: 6px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  padding: 5px 10px;
-  border-radius: 8px;
-  background: var(--rank-skip-bg);
-  color: var(--rank-skip-ink);
-}
-
-.rank-banner.is-priority {
-  background: var(--rank-top-bg);
-  color: var(--rank-top-ink);
-}
-
 .activity-summary {
   margin: 0;
   font-size: 0.95rem;
@@ -448,7 +397,7 @@ a {
   line-height: 1.55;
 }
 
-/* Structured Option Blocks (Free Gardens vs Paid Interior, Fast Food vs Sit-Down, etc.) */
+/* Structured Option Blocks */
 .choices-list {
   display: flex;
   flex-direction: column;
@@ -848,7 +797,7 @@ a {
   color: var(--ink);
   cursor: pointer;
   display: grid;
-  grid-template-columns: 96px minmax(0, 1fr) auto;
+  grid-template-columns: 96px minmax(0, 1fr);
   align-items: center;
   gap: 8px;
   transition: border-color 140ms ease, background-color 140ms ease;
@@ -880,13 +829,6 @@ a {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-}
-
-.sheet-stop-cost {
-  font-size: 0.73rem;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  color: var(--ink-muted);
 }
 
 @media (min-width: 640px) {

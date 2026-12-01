@@ -51,7 +51,7 @@ export function getCETParts(nowMs = Date.now()) {
 export function computeTargetState(nowMs = Date.now()) {
   const { dateISO, minutesOfDay, clockLabel } = getCETParts(nowMs);
 
-  // Before 22 Jan 2027 CET -> default to Day 1 Stop #1
+  // Before 22 Jan 2027 CET -> default to Day 1 Stop 1
   if (dateISO < TRIP_START_DATE) {
     return {
       targetIndex: 0,
@@ -132,16 +132,12 @@ function initApp() {
     btnJumpNow: document.getElementById("btn-jump-now"),
     dayStrip: document.getElementById("day-strip"),
     dayBannerTitle: document.getElementById("day-banner-title"),
-    dayBannerBudget: document.getElementById("day-banner-budget"),
     card: document.getElementById("activity-card"),
     statusBadge: document.getElementById("status-badge"),
-    costPill: document.getElementById("activity-cost"),
     timeRange: document.getElementById("activity-time"),
     title: document.getElementById("activity-title"),
-    costNote: document.getElementById("activity-cost-note"),
     liveProgress: document.getElementById("live-progress"),
     liveProgressFill: document.getElementById("live-progress-fill"),
-    rankBanner: document.getElementById("rank-banner"),
     summary: document.getElementById("activity-summary"),
     choicesList: document.getElementById("choices-list"),
     practicalNote: document.getElementById("practical-note"),
@@ -207,7 +203,7 @@ function initApp() {
 
       const heading = document.createElement("div");
       heading.className = "sheet-day-heading";
-      heading.innerHTML = `<span>${day.fullTitle}</span><span>${day.dayTotal}</span>`;
+      heading.innerHTML = `<span>${day.fullTitle}</span>`;
       group.appendChild(heading);
 
       SLOTS.filter((s) => s.dayIndex === dIdx).forEach((slot) => {
@@ -215,11 +211,9 @@ function initApp() {
         row.type = "button";
         row.className = "sheet-stop-btn";
         row.dataset.stopIndex = String(slot.index);
-        const rankPrefix = slot.rank ? `[#${slot.rank.num}] ` : "";
         row.innerHTML = `
           <span class="sheet-stop-time">${slot.displayTime}</span>
-          <span class="sheet-stop-title">${rankPrefix}${slot.title}</span>
-          <span class="sheet-stop-cost">${slot.cost}</span>
+          <span class="sheet-stop-title">${slot.title}</span>
         `;
         row.addEventListener("click", () => {
           closeSheet();
@@ -237,10 +231,10 @@ function initApp() {
     const slot = SLOTS[currentIndex];
     const day = TRIP_DAYS[slot.dayIndex];
 
-    // Theme switch (Vienna terracotta vs Prague pine teal)
+    // Theme switch (Vienna Danube blue vs Prague pine teal)
     els.html.setAttribute("data-theme", day.theme);
     if (els.metaTheme) {
-      els.metaTheme.setAttribute("content", day.theme === "prague" ? "#19676c" : "#af3d2c");
+      els.metaTheme.setAttribute("content", day.theme === "prague" ? "#19676c" : "#264a87");
     }
 
     // Clock + "Now" reset pill
@@ -258,7 +252,6 @@ function initApp() {
 
     // Day banner
     els.dayBannerTitle.textContent = day.fullTitle;
-    els.dayBannerBudget.textContent = `Day est. ${day.dayTotal}`;
 
     // Status badge & live progress
     const isLiveCard = isAtTarget && targetState.mode === "live";
@@ -277,21 +270,8 @@ function initApp() {
     }
 
     // Core text
-    els.costPill.textContent = slot.cost;
     els.timeRange.textContent = slot.displayTime;
     els.title.textContent = slot.title;
-    els.costNote.textContent = slot.costNote || "";
-    els.costNote.hidden = !slot.costNote;
-
-    // Paid Rank badge
-    if (slot.rank) {
-      els.rankBanner.hidden = false;
-      const isPriority = slot.rank.num <= 2;
-      els.rankBanner.className = `rank-banner${isPriority ? " is-priority" : ""}`;
-      els.rankBanner.textContent = `${isPriority ? "★" : "•"} ${slot.rank.label}`;
-    } else {
-      els.rankBanner.hidden = true;
-    }
 
     els.summary.textContent = slot.summary;
 
